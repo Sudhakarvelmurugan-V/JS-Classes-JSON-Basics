@@ -2,7 +2,7 @@
 
 ## 📌 About This Project
 
-This project covers the fundamentals of JavaScript Classes and JSON (JavaScript Object Notation). It helps to understand object creation, constructors, methods, arrays of objects, and JSON data conversion.
+This project covers the fundamentals of JavaScript Classes and JSON (JavaScript Object Notation). It helps to understand object creation, constructors, methods, arrays of objects, and JSON data conversion..
 
 ## 🎯 Topics Covered
 
